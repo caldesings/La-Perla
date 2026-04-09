@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Perla | Restaurante</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>La Perla</h2>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#reservas">Reservas</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero" id="inicio">
+        <h1 data-aos="fade-down" data-aos-duration="1000">Una Experiencia Culinaria Única</h1>
+        <p data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200">Ingredientes frescos, ambiente cálido y servicio excepcional.</p>
+        <a href="#reservas" class="btn" data-aos="zoom-in" data-aos-duration="1000" data-aos-delay="400">Reservar Ahora</a>
+    </header>
+
+    <section class="seccion" id="galeria" data-aos="fade-up">
+        <h2>Nuestros Platos y Ambiente</h2>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="foto1.jpg   " alt="Restaurante"></div>
+                <div class="swiper-slide"><img src="foto2.jpg" alt="Plato 1"></div>
+                <div class="swiper-slide"><img src="foto4.png" alt="Plato 2"></div>
+                <div class="swiper-slide"><img src="foto3.jpg" alt="Postre"></div>
+            </div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <section class="seccion" id="nosotros" style="background-color: var(--light);">
+        <h2 data-aos="fade-up">Sobre Nosotros</h2>
+        <div class="nosotros-container" data-aos="fade-up" data-aos-delay="200">
+            <div class="grid-2 align-center">
+                
+                <div class="info-nosotros">
+                    <h3>Te esperamos en nuestro local</h3>
+                    <p>Ven a disfrutar de una experiencia única. Síguenos en nuestras redes sociales para no perderte ninguna novedad.</p>
+                    
+                    <div class="horarios">
+                        <h4><i class="far fa-clock" style="color: var(--primary);"></i> Horarios de Apertura:</h4>
+                        <ul>
+                            <li><strong>Mar a Sáb:</strong> 10 a 18 hrs.</li>
+                            <li><strong>Domingos:</strong> 10 a 16 hrs.</li>
+                            <li><strong>Lunes:</strong> Cerrado</li>
+                        </ul>
+                    </div>
+
+                    <div class="redes-sociales">
+                        <a href="https://www.instagram.com/laperla.carrasco/" target="_blank" class="icono-red inst" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://w.app/perla" target="_blank" class="icono-red wpp" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61558568909021&ref=NONE_xav_ig_profile_page_web#" target="_blank" class="icono-red fb" title="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="mapa-container">
+                    <div style="width: 100%; height: 100%; background: #e0e0e0; display: flex; align-items: center; justify-content: center; color: #888;">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6546.855334169053!2d-56.03197748754501!3d-34.870605682932535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f89ea77820d3d%3A0x5e240bd1aacead63!2sLa%20Perla!5e0!3m2!1ses!2suy!4v1775721981754!5m2!1ses!2suy" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion" id="reservas" style="background-color: var(--dark); color: white;">
+        <h2 style="color: var(--primary);" data-aos="fade-up">Haz tu Reserva</h2>
+        <div class="reserva-container" data-aos="zoom-in" data-aos-delay="200">
+            <form id="formulario-reserva">
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label style="color: #333;">Nombre Completo</label>
+                        <input type="text" class="form-control" required placeholder="Ej: Juan Pérez">
+                    </div>
+                    <div class="form-group">
+                        <label style="color: #333;">Teléfono</label>
+                        <input type="tel" class="form-control" required placeholder="Tu número">
+                    </div>
+                </div>
+                <div class="grid-2">
+                    <div class="form-group">
+                        <label style="color: #333;">Fecha y Hora</label>
+                        <input type="text" id="fecha-hora" class="form-control" required placeholder="Selecciona fecha y hora">
+                    </div>
+                    <div class="form-group">
+                        <label style="color: #333;">Número de Personas</label>
+                        <input type="number" class="form-control" min="1" max="20" required placeholder="Cantidad de comensales">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label style="color: #333;">Peticiones Especiales (Opcional)</label>
+                    <textarea class="form-control" rows="3" placeholder="Alergias, celebraciones, etc."></textarea>
+                </div>
+                <button type="submit" class="btn" style="width: 100%;">Confirmar Reserva</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 La Perla. Todos los derechos reservados. Design by gsebastian ®</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://npmcdn.com/flatpickr/dist/l10n/es.js"></script> <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script src="script.js"></script>
+</body>
+</html>
